@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infrastruktur Drainase dan Pengendalian Banjir DKI Jakarta</title>
+<link rel="stylesheet" href="css/leaflet.css"><link rel="stylesheet" href="css/MarkerCluster.css"><link rel="stylesheet" href="css/leaflet-measure.css"><link rel="stylesheet" href="css/fontawesome-all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"><link rel="stylesheet" href="css/app.css"></head>
+<body><div id="app">
+<aside id="side"><div class="hd"><b>Drainase &amp; Banjir Jakarta</b><small>Peta interaktif · Leaflet · qgis2web</small></div>
+<div class="tabs"><button class="on" data-p="p1">Layer</button><button data-p="p2">Cari</button><button data-p="p3">Analisis</button><button data-p="p4">Info</button></div>
+<div class="pn on" id="p1"><div class="cards" id="cd"></div><h4>Filter wilayah</h4>
+<select id="wl"><option value="">Semua wilayah</option><option value="PUSAT">Jakarta Pusat</option><option value="UTARA">Jakarta Utara</option><option value="BARAT">Jakarta Barat</option><option value="SELATAN">Jakarta Selatan</option><option value="TIMUR">Jakarta Timur</option></select><div id="ly"></div></div>
+<div class="pn" id="p2"><h4>Pencarian atribut</h4><input type="text" id="q" placeholder="Nama kali, pompa, pintu air, situ, kecamatan…"><div id="rs"></div></div>
+<div class="pn" id="p3"><h4>Analisis buffer &amp; terdekat</h4><p class="s">Klik satu titik di peta untuk menghitung jumlah dan panjang infrastruktur dalam radius, serta pompa dan pintu air terdekat.</p>
+<label>Radius: <b id="rv">1000 m</b></label><input type="range" id="rr" min="250" max="5000" step="250" value="1000"><button class="btn" id="bt">Mulai analisis (klik peta)</button><div id="ar"></div></div>
+<div class="pn" id="p4"><h4>Sumber data</h4><p class="s">Portal Data DSDA Provinsi DKI Jakarta (portaldatadsda.jakarta.go.id) dan Jakarta Satu (satu.jakarta.go.id), diunduh melalui QGIS. Basemap: Google Road dan Citra Satelit (Esri World Imagery).</p>
+<h4>Fitur</h4><p class="s">Alat ukur jarak &amp; luas, pencarian atribut, filter wilayah, klaster titik, label otomatis, highlight saat hover, lokasi saya, analisis buffer, 2 pilihan basemap (Google Road &amp; Citra Satelit).</p></div></aside>
+<div id="map"><button class="mbtn" id="mb" title="Panel">&#9776;</button>
+<div id="ttl"><button id="tx" title="Ringkas/lengkap">&#9432;</button><h1 id="tt"></h1><p id="ab"></p></div><div id="co"></div></div></div>
+<script src="js/leaflet.js"></script><script src="js/leaflet.markercluster.js"></script><script src="js/leaflet-hash.js"></script><script src="js/leaflet-measure.js"></script>
+<script src="data/BatasAdministrasiKecamatan_1.js"></script><script src="data/Sungai_2.js"></script><script src="data/DrainasePrimer_3.js"></script><script src="data/DrainaseSekunder_4.js"></script><script src="data/DrainaseTersier_5.js"></script><script src="data/PompaAir_6.js"></script><script src="data/PintuAir_7.js"></script><script src="data/Situ_8.js"></script>
+<script src="js/app.js"></script></body></html>
